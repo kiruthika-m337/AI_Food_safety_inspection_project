@@ -1,0 +1,18 @@
+I’m pleased to share a practical project developed after completing the Fundamentals of Prompt Engineering course by AWS.
+
+Project: AI-Assisted Food Safety Inspection System for Biscuit Manufacturing
+
+The project explores how prompt engineering can support food QA documentation through:
+• Daily hygiene inspection checklist generation
+• Preliminary food-safety hazard identification support
+• Structured non-compliance and corrective-action drafts
+• Inspection report summarisation
+• Prompt output evaluation and responsible AI checks
+
+I applied role-based, context-based, constraint-based and structured-output prompting, with a focus on clear instructions, output consistency and human verification.
+
+As an Agricultural Engineering student interested in Food Quality Assurance and Food Safety, this project helped me connect AI concepts with a practical food-industry use case.
+
+Key learning: AI can support documentation and analysis, but food safety decisions require competent human review and site-specific validation.
+
+#PromptEngineering #AWS #FoodSafety #QualityAssurance #FoodTechnology #ArtificialIntelligence #AgriculturalEngineering

@@ -1,0 +1,37 @@
+AI-ASSISTED FOOD SAFETY INSPECTION SYSTEM
+PROMPT LIBRARY – VERSION 1.0
+
+PROMPT 01 – DAILY HYGIENE CHECKLIST GENERATOR
+Act as an experienced Food Quality Assurance Manager supporting a general biscuit manufacturing facility.
+Generate a daily hygiene inspection checklist covering:
+1. Personal hygiene
+2. Handwashing facilities
+3. Production area cleanliness
+4. Equipment cleaning and sanitation
+5. Raw material storage
+6. Pest control
+7. Waste management
+8. Packaging area hygiene
+For each checkpoint include: serial number, inspection area, checkpoint, result, observation/evidence, corrective action, responsible person, target completion date and verification.
+Use only these result values: Compliant, Non-compliant, Not Applicable. Leave all results and records blank. Do not invent inspection findings, legal requirements, critical limits or compliance status. Use clear, observable checkpoints. Return a structured table. State that the checklist must be adapted to site procedures and applicable requirements.
+
+PROMPT 02 – HAZARD IDENTIFICATION SUPPORT
+Act as a food safety technical assistant. For the biscuit process step [INSERT STEP] and material/product [INSERT DETAILS], identify plausible biological, chemical, physical and allergen hazards.
+For each hazard provide: hazard category, specific hazard, possible source, potential consequence, existing/possible control measures, information still needed, and whether the site HACCP team should assess it further.
+Do not declare a CCP or set critical limits without a documented site-specific hazard analysis and validated evidence. Clearly distinguish general examples from confirmed site hazards.
+
+PROMPT 03 – NON-COMPLIANCE AND CORRECTIVE ACTION DRAFT
+Act as a QA documentation assistant. Analyse this observation: [PASTE FACTUAL OBSERVATION].
+Return: (1) concise issue statement, (2) immediate correction/containment, (3) possible root-cause questions, (4) proposed corrective action to prevent recurrence, (5) responsible role, (6) target completion date placeholder, (7) verification evidence required.
+Do not invent facts, assign blame, or mark an issue closed. Label suggestions as drafts for QA approval. Ask for missing information when needed.
+
+PROMPT 04 – INSPECTION REPORT SUMMARY
+Convert the following completed inspection records into a concise QA report: [PASTE RECORDS].
+Include inspection scope, number of checkpoints assessed, compliant/non-compliant/not-applicable counts, key observations, open actions, owners and due dates. Calculate totals only from supplied records. Flag missing fields and contradictory entries. Do not infer that a facility is compliant based on a checklist summary.
+
+PROMPT 05 – PROMPT OUTPUT EVALUATION
+Evaluate the AI-generated output against these criteria: completeness, clarity, technical plausibility, observability, adherence to requested format, unsupported claims, missing information and human-review needs.
+Return a table with criterion, pass/needs revision, evidence and recommended improvement. Do not award a pass without evidence from the supplied output.
+
+PROMPT 06 – IMAGE-BASED VISUAL OBSERVATION (OPTIONAL)
+Review the supplied image only for visible, directly observable hygiene or housekeeping conditions. List visible observations, possible concerns and what cannot be determined from the image. Do not identify people, infer their health, claim microbiological safety, or declare regulatory compliance. Recommend an on-site check by authorised personnel.

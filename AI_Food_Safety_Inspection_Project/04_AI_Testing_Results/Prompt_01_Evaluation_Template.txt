@@ -1,0 +1,26 @@
+PROMPT 01 – EVALUATION RECORD
+Project: AI-Assisted Food Safety Inspection System
+Prompt: Daily Hygiene Checklist Generator
+Facility context: General biscuit manufacturing
+
+Test record (complete only after checking the actual generated output):
+- All 8 inspection areas included: PASS / NEEDS REVISION
+- Required inspection fields included: PASS / NEEDS REVISION
+- Only permitted result values used: PASS / NEEDS REVISION
+- Blank results were left blank: PASS / NEEDS REVISION
+- Checkpoints are observable and practical: PASS / NEEDS REVISION
+- No invented inspection findings: PASS / NEEDS REVISION
+- No unsupported regulatory or HACCP claims: PASS / NEEDS REVISION
+
+Evidence:
+Paste a screenshot or a copy of the generated output here.
+
+Improvements identified:
+1. Review checkpoint specificity and site relevance.
+2. Include allergen cross-contact controls where relevant.
+3. Check pest-monitoring device condition and records.
+4. Clarify storage requirements using approved material specifications.
+5. Ensure non-compliance handling distinguishes immediate correction, root-cause analysis and corrective action.
+
+Conclusion:
+Do not claim that the prompt passed every criterion until each criterion has been verified against the actual output. AI-generated checklist content requires competent review before operational use.
